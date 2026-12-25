@@ -1,5 +1,10 @@
 # public-apis-json-api
-A json api for the <a href="https://github.com/public-apis/public-apis">public-apis</a> repository scrapped with puppeteer, it's json format organized by the categories (animals, books, weather...)
+
+> **Historical JSON snapshot.** This repository contains a generated catalog from the public-apis source list, not a live API service. The checked-in JSON is preserved for reference, without a freshness or availability guarantee.
+>
+> For current API discovery, browse [Reqistry](https://reqistry.dev/) or consult its [REST API reference](https://docs.reqistry.dev/api/overview). Reqistry has a separate API contract; do not assume it is a drop-in replacement for this JSON file.
+
+A generated JSON catalog scraped from the [public-apis](https://github.com/public-apis/public-apis) repository with Puppeteer, organized by category.
 
 <img src="./screenshot/screenshot.png" alt="example"/>
 ## What it contains 
@@ -14,29 +19,15 @@ A json api for the <a href="https://github.com/public-apis/public-apis">public-a
    - Cors
    - Link
 
-### <a href="./result/apis.json">GET JSON API</a>
+### [View the historical JSON snapshot](./result/apis.json)
 
 
-## Contributing
-Before it all, this project have a MIT License, same as the public-apis repository
+## Provenance and licensing
 
+The original list comes from [public-apis/public-apis](https://github.com/public-apis/public-apis), which publishes its own [MIT license and attribution](https://github.com/public-apis/public-apis/blob/master/LICENSE). Preserve the upstream attribution.
 
-First, fork this project or clone it to your envirenment with : 
+The repository previously described its license as MIT, while `package.json` declares ISC; no root LICENSE file is present. The applicable terms for this repository's scraper code and generated data need clarification from the maintainer. This notice does not relicense any code or data.
 
-```
-git clone https://github.com/anasfik/public-apis-json-api.git
-```
+## Historical source
 
-
-Next, run : 
-```
-npm init
-```
-
-
-```
-tsc init
-```
-
-That's it, you can work on it as you want
-
+The TypeScript scraper is under [src/](src/), with dependencies described in [package.json](package.json). Build and run steps have not been verified on a current toolchain.
